@@ -1,5 +1,5 @@
 /* ====================================================
-   ACHIEVEMENTS — AMOLED Black + White
+   ACHIEVEMENTS — AMOLED Cyber Precision
    ==================================================== */
 
 .achievements__container {
@@ -11,49 +11,105 @@
 .achievements__cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.2rem;
+  gap: 1.5rem;
 }
 
 .achievements__card {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  background: var(--card-bg-gradient);
+  border: 1px solid var(--card-border);
   border-radius: var(--radius-lg);
-  padding: 2rem 1.5rem;
-  text-align: center;
-  transition: var(--transition);
+  padding: 2.2rem 1.85rem;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--card-rim-light), 0 15px 35px -5px rgba(0, 0, 0, 0.75);
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.achievements__card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-emerald), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.achievements__card:hover::before {
+  opacity: 1;
 }
 
 .achievements__card:hover {
-  border-color: var(--color-border-hover);
+  border-color: rgba(0, 255, 102, 0.4);
   transform: translateY(-5px);
-  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 20px 45px -8px rgba(0, 0, 0, 0.9), 0 0 25px rgba(0, 255, 102, 0.08);
   cursor: default;
 }
 
-.achievements__card i {
-  color: var(--color-white);
-  opacity: 0.6;
-  font-size: 1.6rem;
-  margin-bottom: 1rem;
-  transition: var(--transition);
-  display: inline-block;
+.ach-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
 }
 
-.achievements__card:hover i {
-  opacity: 1;
-  transform: scale(1.1);
+.ach-badge-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
 }
 
-.achievements__card h4 {
-  font-size: 0.95rem;
-  font-weight: 600;
+.ach-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+}
+
+.ach-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: var(--color-white);
-  margin-bottom: 0.4rem;
+  margin-bottom: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.achievements__card:hover .ach-icon-box {
+  background: var(--accent-emerald);
+  color: #000000;
+  border-color: var(--accent-emerald);
+  box-shadow: 0 0 16px rgba(0, 255, 102, 0.35);
+}
+
+.ach-icon-box svg {
+  width: 22px;
+  height: 22px;
+}
+
+.achievements__card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 0.35rem;
+  letter-spacing: -0.02em;
 }
 
 .achievements__card small {
-  font-size: 0.78rem;
-  color: var(--color-muted);
+  font-size: 0.85rem;
+  color: var(--color-light);
+  font-family: var(--font-main);
+  font-weight: 400;
 }
 
 @media screen and (max-width: 992px) {

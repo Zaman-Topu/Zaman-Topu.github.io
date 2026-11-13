@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- SEO Meta Tags -->
+    <title>{{TITLE}} - Toufique Zaman Topu</title>
+    <meta name="description" content="{{DESCRIPTION}}" />
+    <meta name="keywords" content="{{KEYWORDS}}" />
+    <meta name="author" content="Toufique Zaman Topu" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://zaman-topu.is-a.dev/blog/{{PERMALINK}}" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="{{TITLE}}" />
+    <meta property="og:description" content="{{DESCRIPTION}}" />
+    <meta property="og:url" content="https://zaman-topu.is-a.dev/blog/{{PERMALINK}}" />
+    <meta property="og:image" content="{{IMAGE}}" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{TITLE}}" />
+    <meta name="twitter:description" content="{{DESCRIPTION}}" />
+    <meta name="twitter:image" content="{{IMAGE}}" />
+
+    <link rel="icon" type="image/svg+xml" href="../assets/image/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../assets/css/blog.css" />
+    <link rel="stylesheet" href="../assets/css/blog-post.css" />
+    <link rel="stylesheet" href="../assets/css/blog-post-lang-toggle.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bangla-mode">
+    <!-- Language Toggle Button -->
+    <button class="lang-toggle-post" id="langTogglePost">
+        <i class="bi bi-translate"></i>
+        <span id="langTextPost">English</span>
+    </button>
+
+    <!-- Post Header -->
+    <section class="post-header">
+        <div class="container">
+            <a href="../blog.html" class="back-to-blog">
+                <i class="bi bi-arrow-left"></i>
+                <span data-bn="ব্লগে ফিরুন" data-en="Back to Blog">ব্লগে ফিরুন</span>
+            </a>
+
+            <div class="post-meta-top">
+                <span class="category-badge {{CATEGORY_SLUG}}">{{CATEGORY_NAME}}</span>
+                <span class="post-date"><i class="bi bi-calendar3"></i> {{DATE}}</span>
+                <span class="read-time"><i class="bi bi-clock"></i> {{READ_TIME}}</span>
+            </div>
+
+            <h1 class="post-title">{{TITLE}}</h1>
+            <p class="post-subtitle">{{DESCRIPTION}}</p>
+
+            <div class="author-section">
+                <img src="../assets/image/favicon.svg" alt="তৌফিক জামান" class="author-avatar-large">
+                <div class="author-details">
+                    <h4 data-bn="তৌফিক জামান টপু" data-en="Toufique Zaman Topu">তৌফিক জামান টপু</h4>
+                    <p data-bn="সাইবার নিরাপত্তা উৎসাহী | Ethical Hacker"
+                        data-en="Cybersecurity Enthusiast | Ethical Hacker">সাইবার নিরাপত্তা উৎসাহী | Ethical Hacker</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Post Content -->
+    <article class="post-content">
+        <div class="container">
+            <div class="content-wrapper">
+                {{CONTENT}}
+            </div>
+        </div>
+    </article>
+
+    <!-- Professional Social Sharing Section -->
+    <section class="share-section">
+        <div class="container">
+            <h3 data-bn="এই আর্টিকেল শেয়ার করুন" data-en="Share this article">এই আর্টিকেল শেয়ার করুন</h3>
+            <div class="share-buttons">
+                <a href="https://twitter.com/intent/tweet?text={{TITLE}}&url=https://zaman-topu.is-a.dev/blog/{{PERMALINK}}" target="_blank" class="share-btn twitter" rel="noopener noreferrer">
+                    <i class="bi bi-twitter"></i> Twitter
+                </a>
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https://zaman-topu.is-a.dev/blog/{{PERMALINK}}" target="_blank" class="share-btn facebook" rel="noopener noreferrer">
+                    <i class="bi bi-facebook"></i> Facebook
+                </a>
+                <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://zaman-topu.is-a.dev/blog/{{PERMALINK}}&title={{TITLE}}" target="_blank" class="share-btn linkedin" rel="noopener noreferrer">
+                    <i class="bi bi-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://api.whatsapp.com/send?text={{TITLE}}%20https://zaman-topu.is-a.dev/blog/{{PERMALINK}}" target="_blank" class="share-btn whatsapp" rel="noopener noreferrer" style="background-color: #25D366; color: white;">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                </a>
+                <a href="#" onclick="navigator.clipboard.writeText('https://zaman-topu.is-a.dev/blog/{{PERMALINK}}'); alert('Link copied!'); return false;" class="share-btn copy">
+                    <i class="bi bi-link-45deg"></i> <span data-bn="লিংক কপি করুন" data-en="Copy Link">লিংক কপি করুন</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Posts -->
+    <section class="related-posts">
+        <div class="container">
+            <h3 data-bn="সম্পর্কিত আর্টিকেল" data-en="Related Articles">সম্পর্কিত আর্টিকেল</h3>
+            <div class="row" id="related-posts-container">
+                <!-- Related posts will be dynamically inserted here by JS, but for now we provide generic links -->
+                <div class="col-md-4">
+                    <a href="tryhackme-advanced-web-challenge.html" class="related-card">
+                        <span class="category-badge ctf" data-bn="সিটিএফ রাইটআপ" data-en="CTF Writeup">সিটিএফ রাইটআপ</span>
+                        <h4 data-bn="TryHackMe এডভান্সড ওয়েব চ্যালেঞ্জ" data-en="TryHackMe Web Challenge">TryHackMe এডভান্সড ওয়েব চ্যালেঞ্জ</h4>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="amar-prothom-bug-bounty.html" class="related-card">
+                        <span class="category-badge bugbounty" data-bn="বাগ বাউন্টি" data-en="Bug Bounty">বাগ বাউন্টি</span>
+                        <h4 data-bn="আমার প্রথম বাগ বাউন্টি অভিজ্ঞতা" data-en="My First Bug Bounty">আমার প্রথম বাগ বাউন্টি অভিজ্ঞতা</h4>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="../blog.html" class="related-card">
+                        <span class="category-badge tutorial" data-bn="টিউটোরিয়াল" data-en="Tutorial">টিউটোরিয়াল</span>
+                        <h4 data-bn="আরো টিউটোরিয়াল" data-en="More Tutorials">আরো টিউটোরিয়াল</h4>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+  <footer class="jg-footer">
+    <div class="jg-footer__body">
+      <div class="container">
+        <div class="row align-items-center py-4">
+          <div class="col-12 col-md-7">
+            <div class="jg-footer__logo">Toufique Zaman Topu</div>
+            <div class="jg-footer__meta mt-2">
+              <span>Cybersecurity Researcher</span>
+              <span class="jg-footer__meta-sep">&#x2016;</span>
+              <span>Developer &amp; Founder, Bug Mohol</span>
+            </div>
+            <div class="jg-footer__copy mt-1">
+              &copy;<span id="currentYear">2026</span> Toufique Zaman Topu &mdash; All Rights Reserved.
+            </div>
+          </div>
+          <div class="col-12 col-md-5 text-md-end mt-4 mt-md-0">
+            <div class="jg-footer__follow-label">Follow Me</div>
+            <div class="jg-footer__socials">
+              <a href="https://www.facebook.com/zamantopu.official/" target="_blank" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+              <a href="https://www.instagram.com/zamantopu.official/" target="_blank" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+              <a href="https://www.linkedin.com/in/zaman-topu/" target="_blank" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="https://tryhackme.com/p/zamantopu" target="_blank" title="TryHackMe"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></a>
+              <a href="https://github.com/zaman-topu" target="_blank" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="jg-footer__navbar">
+      <div class="container">
+        <div class="jg-footer__navlinks">
+          <a href="../index.html#about">About Me</a>
+          <a href="../index.html#contact">Contact</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#portfolio">Certifications</a>
+          <a href="../index.html#achievements">Achievements</a>
+          <a href="../blog.html">Blog</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/blog-post-translate.js"></script>
+</body>
+
+</html>

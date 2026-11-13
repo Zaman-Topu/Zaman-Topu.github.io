@@ -1,112 +1,121 @@
 /* ====================================================
-   PORTFOLIO / CERTIFICATIONS — AMOLED Black + White
+   PORTFOLIO / CERTIFICATIONS — AMOLED Cyber Precision
    ==================================================== */
 
-.portfolio-card {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: 1.5rem;
-  transition: var(--transition);
+.cert-card {
+  background: var(--card-bg-gradient) !important;
+  border: 1px solid var(--card-border) !important;
+  border-radius: var(--radius-lg) !important;
+  padding: 1.5rem !important;
+  height: 100%;
   position: relative;
   overflow: hidden;
+  box-shadow: var(--card-rim-light), 0 15px 35px -5px rgba(0, 0, 0, 0.75) !important;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+  display: flex;
+  flex-direction: column;
 }
 
-.portfolio-card:hover {
-  border-color: var(--color-border-hover);
-  transform: translateY(-8px);
-  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
-}
-
-.portfolio-img {
-  height: 190px;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  position: relative;
-  background: var(--color-surface-2);
-}
-
-.portfolio-img::after {
+.cert-card::before {
   content: '';
   position: absolute;
-  inset: 0;
-  background: rgba(255,255,255,0.05);
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-emerald), transparent);
   opacity: 0;
-  transition: opacity 0.4s ease;
-  pointer-events: none;
-  z-index: 1;
+  transition: opacity 0.35s ease;
 }
 
-.portfolio-card:hover .portfolio-img::after {
+.cert-card:hover::before {
   opacity: 1;
 }
 
-.portfolio-img img {
-  height: 100%;
-  width: 100%;
-  object-fit: cover;
-  border-radius: var(--radius-md);
-  transition: transform 0.5s ease;
-  filter: grayscale(10%);
+.cert-card:hover {
+  border-color: rgba(0, 255, 102, 0.35) !important;
+  transform: translateY(-6px) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 22px 48px -10px rgba(0, 0, 0, 0.9), 0 0 25px rgba(0, 255, 102, 0.08) !important;
 }
 
-.portfolio-card:hover .portfolio-img img {
-  transform: scale(1.06);
-  filter: grayscale(0%);
-}
-
-.portfolio-card p {
-  font-size: 0.88rem;
-  margin: 0.8rem 0;
-  color: var(--color-light);
-  font-weight: 500;
-  transition: color 0.3s ease;
-  line-height: 1.4;
-}
-
-.portfolio-card:hover p {
-  color: var(--color-white);
-}
-
-.portfolio-btn {
-  margin: 1rem 0 0.5rem;
+.cert-card-header {
   display: flex;
-  gap: 0.75rem;
-  position: relative;
-  z-index: 10;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
 }
 
-.portfolio-btn .outline-btn,
-.portfolio-btn .solid-btn {
-  padding: 0.6rem 1.2rem;
+.cert-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+}
+
+.cert-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+}
+
+.cert-img {
+  width: 100%;
+  height: 180px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #05070a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 1.1rem;
+}
+
+.cert-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.cert-card:hover .cert-img img {
+  transform: scale(1.05);
+}
+
+.cert-name {
+  font-size: 0.96rem !important;
+  font-weight: 600 !important;
+  color: #FFFFFF !important;
+  margin-bottom: 1.25rem !important;
+  line-height: 1.45;
+  flex-grow: 1;
+}
+
+.cert-btns {
+  margin-top: auto;
+}
+
+.cert-btn-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.8rem 1.25rem;
+  background: #FFFFFF;
+  color: #000000 !important;
+  font-family: var(--font-mono);
+  font-weight: 700;
   font-size: 0.82rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
   border-radius: var(--radius-sm);
-  transition: var(--transition);
-  cursor: pointer;
-  z-index: 100;
-  pointer-events: auto;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  border: 1px solid #FFFFFF;
 }
 
-.portfolio-btn .outline-btn {
-  border: 1px solid var(--color-border-hover);
-  color: var(--color-light);
-  background: transparent;
-}
-
-.portfolio-btn .outline-btn:hover {
-  background: var(--color-white);
-  color: var(--color-bg);
-  border-color: var(--color-white);
-}
-
-.portfolio-btn .solid-btn {
-  background: var(--color-white);
-  color: var(--color-bg) !important;
-  border: 1px solid var(--color-white);
-  font-weight: 600;
-}
-
-.portfolio-btn .solid-btn:hover {
-  background: transparent;
-  color: var(--color-white) !important;
+.cert-btn-solid:hover {
+  background: var(--accent-emerald);
+  border-color: var(--accent-emerald);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 255, 102, 0.35);
 }

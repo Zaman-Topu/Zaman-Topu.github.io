@@ -51,7 +51,7 @@
   .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
 
   /* Stats */
-  .stats-row { flex-wrap: wrap; gap: 1.5rem; justify-content: center; }
+  .stats-row { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .stat-num { font-size: 1.8rem; }
   .stat-div { display: none; }
 
@@ -68,6 +68,7 @@
 }
 
 @media screen and (max-width: 576px) {
+  .stats-row { grid-template-columns: 1fr; }
   .hero-name { font-size: clamp(2rem, 10vw, 3rem); }
   .section-heading { font-size: clamp(1.6rem, 7vw, 2.2rem); }
   .cert-btns { flex-direction: column; gap: 0.5rem; }

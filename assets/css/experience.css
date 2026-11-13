@@ -1,90 +1,145 @@
 /* ====================================================
-   EXPERIENCE — AMOLED Black + White
+   EXPERIENCE / ARSENAL — AMOLED Cyber Precision
    ==================================================== */
 
-.experience {
-  margin-bottom: 1rem;
-}
-
-.experience .about__card {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: 2rem;
-}
-
-.experience .about__card h3 {
-  color: var(--color-white);
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  margin-bottom: 1.5rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.experience-box {
-  flex-wrap: wrap;
-  padding: 0;
-  gap: 0;
-}
-
-.experience-content {
-  width: 50%;
-  text-align: left;
-  padding: 0.7rem 1rem 0.7rem 1.2rem;
-  transition: var(--transition);
+.skill-group-card {
+  background: var(--card-bg-gradient) !important;
+  border: 1px solid var(--card-border) !important;
+  border-radius: var(--radius-lg) !important;
+  padding: 1.85rem 2rem 2.2rem !important;
+  height: 100%;
   position: relative;
-  border-left: 2px solid transparent;
+  overflow: hidden;
+  box-shadow: var(--card-rim-light), 0 15px 35px -5px rgba(0, 0, 0, 0.75) !important;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
 }
 
-.experience-content::before {
+.skill-group-card::before {
   content: '';
   position: absolute;
-  left: -2px;
-  top: 15%;
-  height: 0;
-  width: 2px;
-  background: var(--color-white);
-  transition: height 0.3s ease;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-emerald), transparent);
+  opacity: 0;
+  transition: opacity 0.35s ease;
 }
 
-.experience-content:hover::before {
-  height: 70%;
+.skill-group-card:hover::before {
+  opacity: 1;
 }
 
-.experience-content:hover {
-  transform: translateX(4px);
-  background: rgba(255,255,255,0.02);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+.skill-group-card:hover {
+  border-color: rgba(0, 255, 102, 0.35) !important;
+  transform: translateY(-5px) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 22px 48px -10px rgba(0, 0, 0, 0.9), 0 0 30px rgba(0, 255, 102, 0.08) !important;
 }
 
-.experience-content i {
-  font-size: 1.2rem;
-  color: rgba(255,255,255,0.5);
-  margin-right: 0.5rem;
-  transition: var(--transition);
+/* Terminal top bar */
+.skill-card-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.terminal-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.t-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
   display: inline-block;
 }
 
-.experience-content:hover i {
-  color: var(--color-white);
+.dot-red { background: #FF5F56; box-shadow: 0 0 6px rgba(255, 95, 86, 0.4); }
+.dot-yellow { background: #FFBD2E; box-shadow: 0 0 6px rgba(255, 189, 46, 0.4); }
+.dot-green { background: #27C93F; box-shadow: 0 0 6px rgba(39, 201, 63, 0.4); }
+
+.terminal-prompt-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.5px;
 }
 
-.experience-content h4 {
-  margin-top: 4px;
-  color: var(--color-white);
-  font-weight: 600;
-  font-size: 0.9rem;
-  transition: color 0.3s ease;
+.terminal-badge-cat {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--accent-emerald);
 }
 
-.experience-content small {
-  font-size: 0.75rem;
-  color: var(--color-muted);
-  font-weight: 400;
+.skill-group-title {
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  margin-bottom: 1.5rem !important;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  letter-spacing: -0.01em;
+  padding-bottom: 0 !important;
+  border-bottom: none !important;
 }
 
-.experience-content:hover small {
-  color: var(--color-secondary);
+.skill-group-title svg {
+  color: var(--accent-emerald);
+}
+
+/* Next Level Skill Tags */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.skill-tag {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.55rem !important;
+  padding: 0.55rem 0.95rem !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background: rgba(255, 255, 255, 0.035) !important;
+  color: #F8FAFC !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.82rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2px;
+  transition: all 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+  cursor: default;
+  position: relative;
+}
+
+.skill-tag .tag-indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 6px var(--accent-emerald);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.skill-tag:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(0, 255, 102, 0.6) !important;
+  color: #FFFFFF !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 14px rgba(0, 255, 102, 0.18) !important;
+}
+
+.skill-tag:hover .tag-indicator {
+  transform: scale(1.3);
 }

@@ -1,75 +1,114 @@
 /* ====================================================
-   SERVICES — AMOLED Black + White
+   SERVICES — AMOLED Cyber Precision
    ==================================================== */
 
-.service-card {
-  padding-top: 80px;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  transition: var(--transition);
-  overflow: hidden;
+.svc-card {
+  background: var(--card-bg-gradient) !important;
+  border: 1px solid var(--card-border) !important;
+  border-radius: var(--radius-lg) !important;
+  padding: 2.2rem 2rem !important;
+  height: 100%;
   position: relative;
+  overflow: hidden;
+  box-shadow: var(--card-rim-light), 0 15px 35px -5px rgba(0, 0, 0, 0.75) !important;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
 }
 
-.service-card:hover {
-  border-color: var(--color-border-hover);
-  transform: translateY(-6px);
-  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+.svc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-emerald), transparent);
+  opacity: 0.3;
+  transition: opacity 0.35s ease;
 }
 
-/* Card Header */
-.card-head {
-  width: 100%;
-  height: 60px;
-  background: rgba(255,255,255,0.06);
-  border-bottom: 1px solid var(--color-border);
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-  color: var(--color-white);
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.3px;
-  transition: var(--transition);
+.svc-card:hover::before {
+  opacity: 1;
 }
 
-.service-card:hover .card-head {
-  background: rgba(255,255,255,0.1);
+.svc-card:hover {
+  border-color: rgba(0, 255, 102, 0.35) !important;
+  transform: translateY(-5px) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 20px 45px -8px rgba(0, 0, 0, 0.9), 0 0 25px rgba(0, 255, 102, 0.08) !important;
 }
 
-/* List Items */
-.service-card ul {
-  padding-left: 1.2rem;
-  margin-top: 0.5rem;
-  list-style: none;
-  padding: 1rem 1.5rem;
-}
-
-.service-card li {
-  width: 100%;
-  font-size: 0.88rem;
-  font-weight: 400;
-  text-align: left;
-  margin-bottom: 0.6rem;
-  color: var(--color-light);
-  transition: var(--transition);
+.svc-card-header {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.2rem 0;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
 }
 
-.service-card li:hover {
-  color: var(--color-white);
-  transform: translateX(4px);
+.svc-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
 }
 
-.service-card i {
-  font-size: 1rem;
-  color: rgba(255,255,255,0.5);
-  transition: var(--transition);
-  flex-shrink: 0;
+.svc-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-emerald);
+  margin-bottom: 1.25rem;
+  transition: all 0.3s ease;
 }
 
-.service-card li:hover i {
-  color: var(--color-white);
+.svc-card:hover .svc-icon {
+  background: var(--accent-emerald);
+  color: #000000;
+  box-shadow: 0 0 18px rgba(0, 255, 102, 0.35);
+  border-color: var(--accent-emerald);
+}
+
+.svc-title {
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem !important;
+}
+
+.svc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.svc-list li {
+  font-size: 0.88rem;
+  color: #CBD5E1;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.svc-list li:last-child {
+  border-bottom: none;
+}
+
+.svc-list li::before {
+  content: '›';
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--accent-emerald);
+  font-weight: 700;
+}
+
+.svc-list li:hover {
+  color: #FFFFFF;
+  padding-left: 0.4rem;
 }
